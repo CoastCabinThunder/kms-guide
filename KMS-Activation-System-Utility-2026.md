@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/vxOiH6A3EUMSqqFsB">
+  <a href="https://share.google/ZM96ajyFUw5TssqhM">
     <img src="https://img.shields.io/badge/Download%20Now-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -91,7 +91,7 @@ Wait 10–30 seconds for the process to complete, then restart your computer to 
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/vxOiH6A3EUMSqqFsB">
+  <a href="https://share.google/ZM96ajyFUw5TssqhM">
     <img src="https://img.shields.io/badge/Get%20Started-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -195,7 +195,7 @@ No. Activation applies to your existing installation without any reinstall.
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/vxOiH6A3EUMSqqFsB">
+  <a href="https://share.google/ZM96ajyFUw5TssqhM">
     <img src="https://img.shields.io/badge/Try%20Now-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
